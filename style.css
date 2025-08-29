@@ -1,0 +1,42 @@
+body{
+    width: 100%;
+    background-color: rgb(24, 23, 23);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#quiz-container{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    width: 400px;
+    box-shadow: 10px 15px 10px blue;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 150px;
+}
+h1{
+    font-size: 2rem;
+     color: aqua;
+}
+p{
+    color: aqua;
+    font-size: 1.2rem;
+}
+button{
+    background-color: blue;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: initial;
+}
+button:hover{
+    color: blue;
+    background: black;
+    border: solid blue 2px;
+    transition: 0.5s;
+}
+
